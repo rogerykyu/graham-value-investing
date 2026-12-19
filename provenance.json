@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "generator": {
+    "name": "book-to-skill",
+    "version": "2.1.0"
+  },
+  "generated_on": "2026-12-19",
+  "extraction_mode": "text",
+  "total_sources": 1,
+  "sources": [
+    {
+      "filename": "media_1797719385644_7164821b.pdf",
+      "sha256": "81ffad807e1adaaf30802230e372a68d9a141f3b684c1a249d8f152020aaa985",
+      "format": "pdf",
+      "extraction_method": "pypdf"
+    }
+  ]
+}
